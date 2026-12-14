@@ -1,0 +1,17 @@
+need,policy,within_60_pct,median_min,p90_min,transferred_pct
+head,Nearest facility,42.1,71.1,152.2,56.4
+head,Serious cases to MGM,44.8,65.6,117.3,16.7
+head,"RightFirst, list only",58.2,52.5,107.2,17.9
+head,"RightFirst, live status",67.0,46.5,93.3,1.9
+limb,Nearest facility,67.9,46.6,93.6,16.9
+limb,Serious cases to MGM,67.9,46.6,93.6,16.9
+limb,"RightFirst, list only",68.3,46.7,92.4,16.6
+limb,"RightFirst, live status",77.5,40.3,76.9,0.0
+minor,Nearest facility,81.6,36.2,71.1,0.0
+minor,Serious cases to MGM,81.6,36.2,71.1,0.0
+minor,"RightFirst, list only",81.6,36.2,71.1,0.0
+minor,"RightFirst, live status",81.6,36.2,71.1,0.0
+torso,Nearest facility,55.3,54.8,105.5,35.0
+torso,Serious cases to MGM,45.3,65.7,119.5,14.2
+torso,"RightFirst, list only",64.4,48.2,94.1,18.8
+torso,"RightFirst, live status",74.6,41.9,79.1,1.1

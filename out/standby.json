@@ -1,0 +1,8 @@
+{
+  "ambulances": 6,
+  "tested_on_unseen_calls": 737,
+  "current_within_60_pct": 63.6,
+  "planned_within_60_pct": 80.1,
+  "current_median_response_min": 16.5,
+  "planned_median_response_min": 14.6
+}

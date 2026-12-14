@@ -1,0 +1,75 @@
+name,area,ownership,surgery,ortho,neuro,poly,basis,source,used,note
+MGM Hospital,MGM area,government,1,1,1,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Area Hospital Warangal,,government,1,1,0,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,no,old list gives no town; could not confirm which hospital this is: not routed to
+Area Hospital Narsampet,Narsampet,government,1,1,0,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Area Hospital Jangaon,Jangaon,government,1,1,0,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Sri Sharanya Hospital,Naimnagar,private,1,1,1,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Rohini Medicare,Hanamkonda,private,1,1,1,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Jaya Hospital,Hanamkonda,private,1,1,1,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Max Care Hospital,Hanamkonda,private,1,1,1,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Life Line Hospitals,Hanamkonda,private,0,1,1,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Satya Hospital,Warangal,private,1,1,1,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Warangal Hospitals D&R,Warangal,private,1,1,1,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Medicover Hospital,Hunter Road,private,1,1,1,0,hospital's own claim,medicoverhospitals.in; threebestrated.in,yes,"its site also says trauma emergency surgery is not available, so polytrauma not counted"
+Ajara Hospitals,Mulugu Road,private,1,1,1,1,hospital's own claim,ajarahospitals.com,yes,
+Apollo Reach NSR Hospital,Arepally,private,1,1,1,1,hospital's own claim,apollohospitals.com; apollo247.com,yes,
+Ekashilaa Hospital,Hanamkonda,private,1,1,1,1,hospital's own claim,ekashilaahospitals.com,yes,
+Chakravarthy Hospital,Hanamkonda,private,1,1,1,1,hospital's own claim,chakravarthyhospitals.com,yes,
+Sri Lasya Hospital,Hanamkonda,private,1,1,1,1,hospital's own claim,srilasyahospital.com,yes,
+Laxmi Narasimha Hospital,Naimnagar,private,1,1,0,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Aditya Hospital,Hanamkonda,private,1,1,0,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Veena Medicare,Hanamkonda,private,0,1,0,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Sri Ganesh Orthopaedic Hospital,Hanamkonda,private,0,1,0,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Cure Well Hospital,MGM area,private,1,1,0,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,area assumed
+Guardian Hospital,Mulugu Road,private,0,1,0,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Lalitha Hospital,Mulugu Road,private,1,1,0,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Balaji Hospital,Warangal,private,0,1,0,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+Prasad Hospital,Kazipet,private,0,1,0,1,government list,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,yes,
+"Railway Hospital, Kazipet",Kazipet,railway,0,0,0,0,name only,"VFMatch, South Central Railway",no,"found, but trauma services not verified: not routed to"
+Fathima Multispeciality Hospital,Fathimanagar,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+St Ann's Hospital,Fathimanagar,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+Prathima Relief Institute,Mulugu Road,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+Samraksha Hospital,Warangal,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+Nirmal Hospital,Warangal,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+Kalyani Hospital,Hanamkonda,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+Srinivasa Pinnacle Hospital,Hanamkonda,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+Lavanya Hospital,Hanamkonda,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+Byram Hospital,Hanamkonda,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+Durgam's Hospital,Hanamkonda,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+Health Plus Hospital,Hanamkonda,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+Mithra Hospital,Hanamkonda,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+Rakshith Hospital,Hanamkonda,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+Siri Speciality Hospital,Hanamkonda,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+Sri Lalitha Hospital,Hanamkonda,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+Riya Hospital,Hanamkonda,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+Sri Valli Good Life Hospital,Hanamkonda,private,0,0,0,0,name only,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,"found, but trauma services not verified: not routed to"
+Government Maternity Hospitals (2),,government,0,0,0,0,,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,no,maternity; list gives doubtful trauma codes
+Govt TB and Chest Hospital,,government,0,0,0,0,,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,no,chest hospital; doubtful trauma codes
+Govt Regional Eye Hospital,,government,0,0,0,0,,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,no,eye hospital; doubtful trauma codes
+Warangal Multi Super Speciality Hospital,,government,0,0,0,0,,"medicaldialogues.in, The Hans India",no,not yet fully open (2026)
+Medicare Hospital,,private,0,0,0,0,,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,no,area not found
+Sri Lakshmi Nursing Home,,private,0,0,0,0,,Govt employee health scheme list (old): mcrhrdi.gov.in/fcg22020/week5/EHS HOSPITALS.pdf,no,area not found
+"Eye, dental, ENT, maternity, kidney, cancer, children's and IVF hospitals",,private,0,0,0,0,,Telangana DME recognised-hospital list (name and address only): dme.telangana.gov.in/open_record.php?ID=196,no,do not take crash victims
+Aravinda Hospital,Kazipet,private,0,0,0,0,name only,latlong.net,no,"found, but trauma services not verified: not routed to"
+Matru Sree Hospital,Fathimanagar,private,0,0,0,0,name only,latlong.net,no,"found, but trauma services not verified: not routed to"
+Maheshwara Nursing Home,Arepally,private,0,0,0,0,name only,latlong.net,no,"found, but trauma services not verified: not routed to"
+Jayalaxmi Hospital,Kazipet,private,0,0,0,0,name only,web listing,no,"found, but trauma services not verified: not routed to"
+Pavani Hospital,Kazipet,private,0,0,0,0,name only,web listing,no,"found, but trauma services not verified: not routed to"
+Latha Venkat Ortho & General Care,Kazipet,private,0,0,0,0,name only,housing.com,no,"found, but trauma services not verified: not routed to"
+Vishvanadh Hospital,Kazipet,private,0,0,0,0,name only,housing.com,no,"found, but trauma services not verified: not routed to"
+Fathima Ortho Care,Hanamkonda,private,0,0,0,0,name only,housing.com,no,"found, but trauma services not verified: not routed to"
+Sri Chakra Super Speciality Hospital,Hanamkonda,private,0,0,0,0,name only,starhealth.in,no,"found, but trauma services not verified: not routed to"
+Pramoda Hospital,Hanamkonda,private,0,0,0,0,name only,starhealth.in,no,"found, but trauma services not verified: not routed to"
+Apex Hospital,,private,0,0,0,0,name only,web listing,no,"found, but trauma services not verified: not routed to"
+Srikara Hospital,,private,0,0,0,0,name only,web listing,no,"found, but trauma services not verified: not routed to"
+Seven Hills Hospital,Hanamkonda,private,0,0,0,0,name only,bajajfinservhealth.in,no,"found, but trauma services not verified: not routed to"
+Medha Super Speciality Hospital,Hanamkonda,private,0,0,0,0,name only,bajajfinservhealth.in,no,"found, but trauma services not verified: not routed to"
+Vasavi Hospital,Hanamkonda,private,0,0,0,0,name only,bajajfinservhealth.in,no,"found, but trauma services not verified: not routed to"
+G R Hospital,Hanamkonda,private,0,0,0,0,name only,bajajfinservhealth.in,no,"found, but trauma services not verified: not routed to"
+Sri Uday Multi Speciality Hospital,,private,0,0,0,0,name only,bajajfinservhealth.in,no,"found, but trauma services not verified: not routed to"
+Relief Hospitals,Mulugu Road,private,0,0,0,0,name only,bajajfinservhealth.in,no,"found, but trauma services not verified: not routed to"
+Prashanthi Hospital,Hanamkonda,private,0,0,0,0,name only,NABH list,no,"found, but trauma services not verified: not routed to"
+Madicare General Hospital,,private,0,0,0,0,name only,dme.telangana.gov.in,no,"found, but trauma services not verified: not routed to"
+Christu Jyothi Hospital,Hanamkonda,private,0,0,0,0,name only,dme.telangana.gov.in,no,"found, but trauma services not verified: not routed to"
+Med Health Hospital,Hanamkonda,private,0,0,0,0,name only,dme.telangana.gov.in,no,"found, but trauma services not verified: not routed to"
+Area Hospital Mulugu,Mulugu,government,0,0,0,0,name only,policybazaar.com PMJAY list,no,"found, but trauma services not verified: not routed to"

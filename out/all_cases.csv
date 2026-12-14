@@ -1,0 +1,5 @@
+policy,within_60_pct,median_min,p90_min,transferred_pct
+Nearest facility,59.1,53.0,117.3,30.8
+Serious cases to MGM,58.5,53.0,106.6,13.8
+"RightFirst, list only",66.3,47.3,95.7,14.8
+"RightFirst, live status",74.0,42.2,80.9,0.8

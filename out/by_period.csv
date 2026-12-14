@@ -1,0 +1,13 @@
+period,policy,within_60_pct,median_min,p90_min,transferred_pct
+day,Nearest facility,64.2,48.3,105.5,26.6
+day,Serious cases to MGM,65.2,48.5,97.5,8.5
+day,"RightFirst, list only",71.3,43.3,82.9,10.0
+day,"RightFirst, live status",76.6,40.1,75.4,1.1
+evening peak,Nearest facility,52.9,57.4,130.0,30.0
+evening peak,Serious cases to MGM,49.0,60.8,122.5,11.9
+evening peak,"RightFirst, list only",61.2,54.5,106.9,13.0
+evening peak,"RightFirst, live status",66.9,50.8,92.4,0.6
+night,Nearest facility,57.7,53.0,124.3,39.1
+night,Serious cases to MGM,58.3,50.2,104.8,25.0
+night,"RightFirst, list only",63.9,45.4,96.7,25.0
+night,"RightFirst, live status",78.1,38.2,78.7,0.7

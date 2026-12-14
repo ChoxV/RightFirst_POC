@@ -1,0 +1,10 @@
+scenario,Nearest facility,Serious cases to MGM,"RightFirst, list only","RightFirst, live status"
+base,46.1,45.0,60.1,69.3
+referral 20 min,56.5,48.3,65.4,69.3
+referral 90 min,41.7,44.6,58.6,69.3
+monsoon: speeds -20%,38.9,33.9,50.6,58.3
+speeds +20%,50.7,54.4,68.3,78.5
+specialist cover -20 points,37.7,36.2,48.1,66.7
+half of bystanders use it,46.1,45.0,55.4,61.4
+no bystander uses it,46.1,45.0,50.8,53.8
+"government list only, no hospital claims",35.0,43.8,54.7,64.5

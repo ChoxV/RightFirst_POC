@@ -1,0 +1,97 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RightFirst: Warangal area prototype</title><style>
+body{margin:0;font-family:system-ui,"Noto Sans Telugu","Noto Sans Devanagari",Arial,sans-serif;background:#f4f1ea;color:#14213d}
+header{background:#14213d;color:#fff;padding:10px 16px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.warn{background:#e8a317;color:#14213d;padding:6px 16px;font-weight:600}
+main{display:flex;gap:14px;padding:14px;flex-wrap:wrap}canvas{background:#fff;border:1px solid #c9c4b5;width:100%;max-width:680px;height:auto;align-self:flex-start;cursor:crosshair}
+aside{flex:1;min-width:300px}button,select{font:inherit;padding:8px 11px;margin:0 4px 6px 0;border:1px solid #14213d;background:#fff;color:#14213d;border-radius:6px;cursor:pointer}
+button.on{background:#14213d;color:#fff}.card{background:#fff;border-left:7px solid #1d6f66;padding:12px;margin:10px 0}
+.card.bad{border-color:#c0392b}.big{font-size:28px;font-weight:700}.call{display:inline-block;background:#c0392b;color:#fff;font-weight:700;padding:10px 18px;border-radius:6px;text-decoration:none;margin-right:8px}
+label{display:block;font-size:14px;padding:3px 0}small{color:#4a5568}
+@media(max-width:760px){main{flex-direction:column;flex-wrap:nowrap}aside{order:-1;min-width:0}#out{position:sticky;bottom:0;background:#f4f1ea;max-height:34vh;overflow-y:auto;border-top:2px solid #14213d;z-index:5}#out .card{margin:6px 0;padding:8px 10px}#out .big{font-size:22px}}</style></head><body>
+<header><b>RightFirst</b><span><button data-l="en">English</button><button data-l="te">తెలుగు</button><button data-l="hi">हिन्दी</button></span></header>
+<div class="warn" id="warn"></div>
+<main><canvas id="c" width="680" height="560"></canvas><aside>
+<a class="call" href="tel:112">112</a><a class="call" href="tel:108">108</a>
+<p><b id="q1"></b></p><button id="gps"></button><div id="towns"></div>
+<p><b id="q2"></b></p><div id="needs"></div><label><input type="checkbox" id="un"> <span id="unl"></span></label>
+<p><b id="q3"></b></p><div id="modes"></div><select id="per"></select><div id="out"></div>
+<details><summary id="dutyl"></summary><div id="hos"></div></details></aside></main>
+<script>
+const D=/*DATA*/;
+const T={en:{also:"Also close:",gov:"Government option:",government:"government",private:"private",railway:"government",legend:"Green: listed for this injury. Red: crash.",warn:"PROTOTYPE with an unverified hospital list and estimated times. In an emergency call 112 or 108.",q1:"Where is the crash? Tap the map or a town",q2:"What do you see?",q3:"How is the victim travelling, and when?",
+head:"Head injury / not responding",torso:"Chest or belly / heavy bleeding",limb:"Broken arm or leg",minor:"Small injury",un:"Cannot breathe well, or bleeding will not stop",
+amb:"108 ambulance",auto:"Auto",car:"Own vehicle",go:"Take to",then:"After first aid, move to",min:"minutes to definitive care (estimate)",near:"If taken to the nearest place first",gps:"Use my location",duty:"Specialist cover on duty (call taker)",far:"You are outside the mapped corridors. Call 112.",none:"No listed hospital can be chosen. Call 112.",day:"Day",peak:"Evening peak",night:"Night"},
+te:{also:"దగ్గరలో ఇవి కూడా:",gov:"ప్రభుత్వ ఆసుపత్రి:",government:"ప్రభుత్వ",private:"ప్రైవేట్",railway:"ప్రభుత్వ",legend:"ఆకుపచ్చ: ఈ గాయానికి జాబితాలో ఉన్న ఆసుపత్రి. ఎరుపు: ప్రమాద స్థలం.",warn:"ఇది నమూనా మాత్రమే. ఆసుపత్రుల జాబితా ధృవీకరించలేదు, సమయాలు అంచనా. అత్యవసరమైతే 112 లేదా 108 కి ఫోన్ చేయండి.",q1:"ప్రమాదం ఎక్కడ జరిగింది? పటంపై లేదా ఊరిపై నొక్కండి",q2:"మీకు ఏమి కనిపిస్తోంది?",q3:"గాయపడిన వ్యక్తిని ఎలా, ఎప్పుడు తీసుకెళ్తున్నారు?",
+head:"తలకు గాయం / స్పృహ లేదు",torso:"ఛాతీ లేదా కడుపు గాయం / ఎక్కువ రక్తస్రావం",limb:"చేయి లేదా కాలు విరిగింది",minor:"చిన్న గాయం",un:"శ్వాస ఇబ్బంది, లేదా రక్తం ఆగడం లేదు",
+amb:"108 అంబులెన్స్",auto:"ఆటో",car:"సొంత వాహనం",go:"ఇక్కడికి తీసుకెళ్లండి",then:"ప్రథమ చికిత్స తర్వాత ఇక్కడికి తరలించండి",min:"నిమిషాల్లో పూర్తి చికిత్స (అంచనా)",near:"ముందు దగ్గరి చోటికి తీసుకెళ్తే",gps:"నా స్థానం వాడండి",duty:"డ్యూటీలో ఉన్న నిపుణులు (కాల్ సెంటర్)",far:"మీరు పటంలోని రోడ్లకు దూరంగా ఉన్నారు. 112 కి ఫోన్ చేయండి.",none:"ఆసుపత్రి దొరకలేదు. 112 కి ఫోన్ చేయండి.",day:"పగలు",peak:"సాయంత్రం రద్దీ",night:"రాత్రి"},
+hi:{also:"पास में ये भी:",gov:"सरकारी विकल्प:",government:"सरकारी",private:"निजी",railway:"सरकारी",legend:"हरा: इस चोट के लिए सूची में अस्पताल। लाल: दुर्घटना स्थल।",warn:"यह केवल एक नमूना है। अस्पतालों की सूची की पुष्टि नहीं हुई है और समय अनुमानित है। आपात स्थिति में 112 या 108 पर फ़ोन करें।",q1:"दुर्घटना कहाँ हुई? नक्शे या कस्बे पर दबाएँ",q2:"आपको क्या दिख रहा है?",q3:"घायल को कैसे और कब ले जा रहे हैं?",
+head:"सिर में चोट / होश नहीं",torso:"सीने या पेट में चोट / बहुत खून बहना",limb:"हाथ या पैर टूटा",minor:"मामूली चोट",un:"साँस लेने में दिक्कत, या खून नहीं रुक रहा",
+amb:"108 एम्बुलेंस",auto:"ऑटो",car:"निजी वाहन",go:"यहाँ ले जाएँ",then:"प्राथमिक उपचार के बाद यहाँ ले जाएँ",min:"मिनट में पूरा इलाज (अनुमान)",near:"अगर पहले सबसे पास की जगह ले गए",gps:"मेरी जगह लें",duty:"ड्यूटी पर विशेषज्ञ (कॉल सेंटर)",far:"आप नक्शे की सड़कों से दूर हैं। 112 पर फ़ोन करें।",none:"कोई अस्पताल नहीं मिला। 112 पर फ़ोन करें।",day:"दिन",peak:"शाम की भीड़",night:"रात"}};
+const MODES={amb:"108 ambulance",auto:"auto-rickshaw",car:"private vehicle"};
+let L="en",need="head",mode="amb",node=D.towns.indexOf("Jangaon"),per="night",outside=false,on=D.hospitals.map(()=>true);
+const $=i=>document.getElementById(i),c=$("c"),g=c.getContext("2d");
+const xs=D.nodes.map(n=>n[0]),ys=D.nodes.map(n=>n[1]),x0=Math.min(...xs),y0=Math.min(...ys);
+const S=Math.min((c.width-110)/(Math.max(...xs)-x0),(c.height-90)/(Math.max(...ys)-y0));
+const sx=x=>50+(x-x0)*S,sy=y=>c.height-45-(y-y0)*S;
+const argmin=(ids,f)=>ids.reduce((a,b)=>f(b)<f(a)?b:a);
+function decide(){
+ const slow=1/D.speed[MODES[mode]],th=D.th[per],all=D.hospitals.map((_,i)=>i);
+ const t=th.map(r=>r[node]*slow),bt=(a,b)=>th[a][D.hospitals[b].node]*slow;
+ const cap=all.filter(i=>on[i]&&D.needs[need].every(k=>D.hospitals[i][k]));
+ const near=argmin(all,i=>t[i]);
+ if(!cap.length)return{near,none:true};
+ const best=argmin(cap,i=>t[i]);
+ let first=best,final=best,mins=t[best];
+ if($("un").checked&&!cap.includes(near)&&t[best]-t[near]>D.cfg.detour_limit){
+  first=near;final=argmin(cap,i=>bt(near,i));mins=t[near]+D.cfg.stabilise+bt(near,final);}
+ let usual=t[near];
+ if(!cap.includes(near)){const n=argmin(cap,i=>bt(near,i));usual=t[near]+($("un").checked?D.cfg.stabilise:D.cfg.referral)+bt(near,n);}
+ const pre=mode==="amb"?D.cfg.dispatch+D.tb[per][node]+D.cfg.on_scene:D.pickup[MODES[mode]];
+ return{near,first,final,mins,usual,pre,cap};
+}
+function draw(){
+ const t=T[L],r=decide();
+ g.clearRect(0,0,c.width,c.height);g.strokeStyle="#8a8f9c";g.lineWidth=3;
+ for(const[a,b]of D.edges){g.beginPath();g.moveTo(sx(D.nodes[a][0]),sy(D.nodes[a][1]));g.lineTo(sx(D.nodes[b][0]),sy(D.nodes[b][1]));g.stroke();}
+ const lab={"Warangal":[-26,24],"Hanamkonda":[-92,-6],"Kazipet":[-62,18]};
+ D.towns.forEach((n,i)=>{const[x,y]=D.nodes[i];const city=i<D.areas,z=city?5:7;
+  const ok=!r.none&&D.hospitals.some((h,j)=>h.node===i&&r.cap.includes(j));g.fillStyle=ok?"#1d6f66":"#999";g.fillRect(sx(x)-z,sy(y)-z,2*z,2*z);
+  if(!r.none&&D.hospitals[r.final].node===i){g.strokeStyle="#e8a317";g.lineWidth=4;g.strokeRect(sx(x)-z-5,sy(y)-z-5,2*z+10,2*z+10);}
+  const off=lab[n]||(city?null:[-22,-14]);if(off){g.fillStyle="#14213d";g.font="bold 13px system-ui";g.fillText(n,sx(x)+off[0],sy(y)+off[1]);}});
+ g.fillStyle="#4a5568";g.font="13px system-ui";g.fillText(t.legend,12,c.height-12);
+ const[x,y]=D.nodes[node];g.fillStyle="#c0392b";g.beginPath();g.arc(sx(x),sy(y),9,0,7);g.fill();
+ let o;
+ if(outside)o=`<div class="card bad"><b>${t.far}</b></div>`;
+ else if(r.none)o=`<div class="card bad"><b>${t.none}</b></div>`;
+ else{const H=D.hospitals,h=i=>H[i].name,tag=i=>`<small>(${t[H[i].ownership]})</small>`,m=v=>Math.round(v+r.pre);
+  const tm=i=>D.th[per][i][node]/D.speed[MODES[mode]];
+  const also=r.cap.filter(i=>i!==r.first&&tm(i)<=tm(r.first)+5).sort((a,b)=>tm(a)-tm(b)).slice(0,3);
+  const gov=r.cap.filter(i=>H[i].ownership==="government").sort((a,b)=>tm(a)-tm(b))[0];
+  o=`<div class="card"><div>${t.go}</div><div class="big">${h(r.first)}</div>${tag(r.first)}`+(r.first!==r.final?`<div>${t.then}: <b>${h(r.final)}</b> ${tag(r.final)}</div>`:"")+
+   `<div><b>${m(r.mins)}</b> ${t.min}</div>`+(also.length&&r.first===r.final?`<div><small>${t.also} ${also.map(h).join(", ")}</small></div>`:"")+
+   (gov!==undefined&&r.first===r.final&&!also.includes(gov)&&H[r.final].ownership!=="government"?`<div><small>${t.gov} ${h(gov)}, ${m(tm(gov))} ${t.min}</small></div>`:"")+`</div>`+
+   (r.usual>r.mins+.5?`<div class="card bad">${t.near}: ${h(r.near)}<br><b>${m(r.usual)}</b> ${t.min}</div>`:"");}
+ $("out").innerHTML=o;
+}
+function group(id,keys,cur,set){$(id).innerHTML="";for(const k of keys){const b=document.createElement("button");b.textContent=T[L][k];b.id=id+"_"+k;
+ if(k===cur)b.classList.add("on");b.onclick=()=>{set(k);render();};$(id).appendChild(b);}}
+function render(){
+ const t=T[L];document.documentElement.lang=L;
+ for(const[i,k]of[["warn","warn"],["q1","q1"],["q2","q2"],["q3","q3"],["unl","un"],["gps","gps"],["dutyl","duty"]])$(i).textContent=t[k];
+ group("needs",["head","torso","limb","minor"],need,k=>need=k);group("modes",["amb","auto","car"],mode,k=>mode=k);
+ $("per").innerHTML=[["day","day"],["evening peak","peak"],["night","night"]].map(([v,k])=>`<option value="${v}" ${v===per?"selected":""}>${t[k]}</option>`).join("");
+ $("towns").innerHTML="";D.towns.forEach((n,i)=>{const b=document.createElement("button");b.textContent=n;b.onclick=()=>{node=i;outside=false;draw();};$("towns").appendChild(b);});
+ document.querySelectorAll("[data-l]").forEach(b=>b.classList.toggle("on",b.dataset.l===L));draw();
+}
+document.querySelectorAll("[data-l]").forEach(b=>b.onclick=()=>{L=b.dataset.l;render();});
+D.hospitals.forEach((h,i)=>{if(!(h.surgery||h.ortho||h.neuro||h.poly))return;const l=document.createElement("label");l.innerHTML=`<input type="checkbox" checked id="h${i}"> ${h.name}`;$("hos").appendChild(l);l.firstChild.onchange=e=>{on[i]=e.target.checked;draw();};});
+$("un").onchange=draw;$("per").onchange=e=>{per=e.target.value;draw();};
+const nearest=(f)=>D.nodes.map((_,i)=>i).reduce((a,i)=>f(i)<f(a)?i:a,0);
+c.onclick=e=>{const b=c.getBoundingClientRect(),px=(e.clientX-b.left)*c.width/b.width,py=(e.clientY-b.top)*c.height/b.height;
+ node=nearest(j=>Math.hypot(sx(D.nodes[j][0])-px,sy(D.nodes[j][1])-py));outside=false;draw();};
+$("gps").onclick=()=>navigator.geolocation&&navigator.geolocation.getCurrentPosition(p=>{
+ const x=(p.coords.longitude-79.5833)*111.32*Math.cos(18*Math.PI/180),y=(p.coords.latitude-18)*110.57;
+ const d=j=>Math.hypot(D.nodes[j][0]-x,D.nodes[j][1]-y);node=nearest(d);outside=d(node)>5;draw();},()=>{});
+render();
+</script></body></html>

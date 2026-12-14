@@ -1,0 +1,10 @@
+corridor,from,to,weight,weight_basis
+Khammam road to Wardhannapet,Warangal,Wardhannapet,108,"police count, 3 years, whole stretch"
+Karimnagar road to Huzurabad,Naimnagar,Huzurabad,79,"police count, 3 years, whole stretch"
+Kazipet-Ghanpur (NH-163),Kazipet,Station Ghanpur,40,ASSUMED
+Ghanpur-Jangaon (NH-163),Station Ghanpur,Jangaon,50,ASSUMED
+Arepally-Mulugu,Arepally,Mulugu,75,ASSUMED
+Warangal-Narsampet,Warangal,Narsampet,60,ASSUMED
+Arepally-Parkal,Arepally,Parkal,45,ASSUMED
+Parkal-Mulugu,Parkal,Mulugu,20,ASSUMED
+Narsampet-Mulugu,Narsampet,Mulugu,20,ASSUMED
