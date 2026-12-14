@@ -110,8 +110,9 @@ Place and hospital names on the page are in English only.
 
 ## 7. Demo and pitch links
 - Demo video: [PASTE GOOGLE DRIVE LINK]
-- Pitch deck: [PASTE GOOGLE DRIVE LINK]
+- Pitch deck: https://canva.link/ngfeb2syzxpefl2
 
 ## 8. Team
 Shivam Singh, NIT Warangal (idea, analysis, proof of concept).
-Developed with AI assistance (Claude).
+Prateek Prasoon , NIT Warangal
+Developed with AI assistance (Claude)
